@@ -1,3 +1,6 @@
+---
+description: "ファイル単位の依存関係マップ。エントリーポイント、呼び出しの流れ、パッケージ依存表、テストの対応を扱う。変更の影響範囲を調べるとき、コードの場所を探すときに読む。"
+---
 # File Map
 
 > File-level dependency map for alfred-sequential-number.

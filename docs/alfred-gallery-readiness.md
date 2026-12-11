@@ -1,3 +1,6 @@
+---
+description: "このワークフローが Alfred Gallery の提出要件とスタイルガイドをどこまで満たしているかのチェックリスト。提出手順、確認項目、このドキュメントの範囲外の事項を扱う。Gallery への提出準備や対応状況を確認するときに読む。"
+---
 # Alfred Gallery Readiness
 
 Tracks this Workflow's compliance with the
