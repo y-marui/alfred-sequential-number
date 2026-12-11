@@ -1,3 +1,6 @@
+---
+description: "Alfred の結果アイテムの UI 規約。結果アイテムの構造、title・subtitle の文章規則（絵文字禁止、プレビューの省略）、空・エラー表示、アイコン、キーボードショートカット、レイアウトを扱う。表示内容を変更するときに読む。"
+---
 # UI Design
 
 Alfred Script Filter workflows present results as a list of items in the Alfred

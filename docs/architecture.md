@@ -1,3 +1,6 @@
+---
+description: "このワークフロー（Go 製）の構造を説明する。エントリーポイント、ディレクトリ構成、主な依存、Configuration Builder（userconfigurationconfig）の扱いと変数の受け渡しを扱う。コード構造や設定項目の追加を検討するときに読む。"
+---
 # Architecture
 
 ## Overview
@@ -52,7 +55,8 @@ None. `internal/seq` and `internal/seqcmd` use only the Go standard library
 ## Alfred Configuration Builder (`userconfigurationconfig`)
 
 Alfred 5 の Configuration Builder は `info.plist` の `userconfigurationconfig` キーで定義する。
-利用可能な全型・各キーの詳細は [`docs/configuration-builder.md`](configuration-builder.md) を参照。
+利用可能な全型・各キーの詳細は [`docs/alfred-workflow-notes/configuration-builder.md`](alfred-workflow-notes/configuration-builder.md)、
+このプロジェクトでの使い方は [`docs/configuration-builder.md`](configuration-builder.md) を参照。
 
 This workflow declares no Config Builder variables — `userconfigurationconfig` is an
 empty array. (The Python implementation had a `use_uv` checkbox that selected between

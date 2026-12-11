@@ -1,3 +1,6 @@
+---
+description: "seq コマンド（既定、bin/oct/hex/Hex/alf/Alf、fmt、先頭スペースモード）の機能仕様。複数範囲の挙動、データフロー、エラー処理、設定変数、制約を扱う。動作の定義を確認・変更するときに読む。"
+---
 # Specification
 
 > Functional specification, behavior definition, and data flow for alfred-sequential-number.
