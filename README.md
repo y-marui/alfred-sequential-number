@@ -134,7 +134,6 @@ Generate sequential values with a custom format string (default format: `item-#`
 | [docs/specification.md](docs/specification.md) | Functional specification and data flow |
 | [docs/architecture.md](docs/architecture.md) | Architecture and layer design |
 | [docs/ui-design.md](docs/ui-design.md) | Alfred result item UI conventions |
-| [docs/file-map.md](docs/file-map.md) | File-level dependency map |
 
 ## Development
 
